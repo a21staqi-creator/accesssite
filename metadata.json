@@ -1,0 +1,6 @@
+{
+  "name": "ACCESS",
+  "description": "پلتفرم جامع طراحی سایت، فروشگاه آنلاین، ربات تلگرام، خدمات VPN، منوی دیجیتال و پروژه‌های اختصاصی — CONNECT · BUILD · BEYOND",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
