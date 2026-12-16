@@ -147,7 +147,11 @@ export default {
     }
 
     try {
-      const input = await request.json() as {
+      const rawBody = await request.arrayBuffer();
+      if (rawBody.byteLength > MAX_BODY_BYTES) {
+        return json({ error: "Request too large" }, 413, cors);
+      }
+      const input = JSON.parse(new TextDecoder().decode(rawBody)) as {
         to?: string; subject?: string; text?: string; html?: string;
       };
       if (!input.to || !validEmail(input.to) ||
