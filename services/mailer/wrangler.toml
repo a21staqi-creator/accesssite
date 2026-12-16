@@ -1,0 +1,8 @@
+name = "accesssite-mailer"
+main = "src/index.ts"
+compatibility_date = "2026-12-17"
+workers_dev = true
+
+[vars]
+MAIL_FROM = "access.norepl@gmail.com"
+ALLOWED_ORIGINS = "https://access.ts256.ir"
